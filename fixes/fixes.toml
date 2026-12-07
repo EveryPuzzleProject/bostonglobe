@@ -1,5 +1,5 @@
 # Fixes for the Boston Globe print harvest (xword-ocr harvests/bostonglobe-print).
-# See xword-ocr docs/fixing.md.
+# See xword-ocr docs/fixing.md (branch 0.x: the old pipeline that reads this file).
 #
 # The pages come from a folder of Newspapers.com clippings, not archive.org:
 # bostonglobe-scans print/pages.tsv (xword-ocr docs/sources.md). An issue is a
@@ -17,7 +17,7 @@
 # OCR hints for the Globe Magazine's layout. Each puzzle has a page (or a facing
 # page) of its own, headed in display type: "The Globe Puzzle" over its title, with
 # "Harder" / "Easier" on double-issue Sundays. Read that block as the heading
-# (xword-ocr docs/fixing.md, heading_blocks).
+# (xword-ocr docs/fixing.md on branch 0.x, heading_blocks).
 # ---------------------------------------------------------------------------
 [ocr]
 heading_blocks = true
